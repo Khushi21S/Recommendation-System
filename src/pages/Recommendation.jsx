@@ -7,7 +7,7 @@ import Backbutton from "../components/Backbutton";
 
 const Recommendations = () => {
   const location = useLocation();
-  const mood = location.state?.mood;
+  const mood = location.state?.mood || "Sad";
   const navigate = useNavigate();
 
   const [loading, setLoading] = useState(true);
